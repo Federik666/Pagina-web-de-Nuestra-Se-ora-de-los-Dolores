@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parroquia Nuestra Señora de los Dolores</title>
+    <link rel="icon" type="image/x-icon" href="Logo.ico">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+<!-- ======================== HEADER PRINCIPAL ======================== -->
+<header class="head">
+
+    <nav class="main-nav">
+
+        <!-- LOGO A LA IZQUIERDA (OCULTO HASTA SCROLL) -->
+        <div class="nav-left">
+            <img src="Logo.ico" class="nav-logo" alt="Logo Parroquia">
+        </div>
+
+        <!-- MENÚ A LA DERECHA -->
+        <div class="nav-right">
+
+            <a href="index.html">Inicio</a>
+
+            <div class="dropdown">
+                <a href="Sacramentos.html">Sacramentos ▾</a>
+
+                <div class="dropdown-menu">
+                    <a href="Sacramentos.html#bautismo">Bautismo</a>
+                    <a href="Sacramentos.html#catequesis">Catequesis</a>
+                    <a href="Sacramentos.html#funerales">Funerales</a>
+                    <a href="Sacramentos.html#confesiones">Confesiones</a>
+                    <a href="Sacramentos.html#matrimonio">Matrimonio</a>
+                    <a href="Sacramentos.html#uncion">Unción a los enfermos</a>
+                    <a href="Sacramentos.html#bendiciones">Bendiciones especiales</a>
+                </div>
+            </div>
+
+            <a href="Horarios.html">Horarios</a>
+            <a href="Nosotros.html">Nosotros</a>
+            <a href="Galeria.html">Galería</a>
+
+        </div>
+
+    </nav>
+
+</header>
+
+
+<!-- ======================== BIENVENIDA ======================== -->
+<section class="Bienvenida">
+    <img src="Logo.png" class="Logo" alt="Logo Parroquia">
+
+    <h1>
+        PARROQUIA <span class="dorado">NUESTRA SEÑORA DE LOS DOLORES</span>
+    </h1>
+    <h2>Bienvenidos a Nuestra Parroquia</h2>
+    <p>“Donde dos o tres se reúnen en mi nombre, allí estoy yo en medio de ellos.” — Mateo 18:20</p>
+</section>
+
+
+<!-- ======================== PLANES PASTORALES ======================== -->
+<section class="PlanesPastorales">
+    <h2>PLANES PASTORALES</h2>
+
+    <div class="Planes-Contenedor">
+
+        <!-- Botón 1 -->
+        <a class="Plan-Boton" 
+           href="https://arquidiocesisdepanama.org/wp-content/uploads/2020/03/plan_pastoral_2015_arquipanama.pdf"
+           target="_blank">
+            <img src="Cruz.png" alt="Cruz">
+            <span>Plan Pastoral Arquidiócesis de Panamá</span>
+        </a>
+
+        <!-- Botón 2 -->
+        <a class="Plan-Boton" href="#">
+            <img src="Cruz.png" alt="Cruz">
+            <span>Plan Pastoral Parroquial</span>
+        </a>
+
+    </div>
+</section>
+
+
+
+<!-- ======================== SERVICIOS ======================== -->
+<section class="Servicios">
+
+    <div class="Servicio-card">
+        <h2>HORARIOS</h2>
+        <p>Lunes a viernes 8:00 a.m. a 5:00 p.m.</p>
+        <p>Sábados 8:00 a.m. a 12:00md</p>
+        <a href="Horarios.html" class="Boton">Ver Horarios</a>
+    </div>
+
+    <div class="Servicio-card">
+        <h2>DONACIONES</h2>
+        <p>Tu granito de arena ayudará a sostener la misión y el templo.</p>
+        <a href="https://www.instagram.com/p/CIqzqgClgLv/?utm_source=ig_web_copy_link" class="Boton">Donativos</a>
+    </div>
+
+    <div class="Servicio-card">
+        <h2>INTENCIONES</h2>
+        <p>Agenda tus intenciones de misa en los horarios de oficina.</p>
+        <a href="https://wa.me/50762074011" class="Boton">Whatsapp</a>
+    </div>
+
+</section>
+
+
+
+<!-- ======================== SACRAMENTOS ENLACES ======================== -->
+<section class="sacramentos">
+    <div class="Sacramentos-Contenido">
+
+        <h2>SACRAMENTOS</h2>
+
+        <div class="Sacramentos-Enlaces">
+            <a href="Sacramentos.html#bautismo">Bautismo</a>
+            <a href="Sacramentos.html#catequesis">Catequesis</a>
+            <a href="Sacramentos.html#funerales">Funerales</a>
+            <a href="Sacramentos.html#confesiones">Confesiones</a>
+            <a href="Sacramentos.html#matrimonio">Matrimonio</a>
+            <a href="Sacramentos.html#uncion">Unción a los enfermos</a>
+            <a href="Sacramentos.html#bendiciones">Bendiciones especiales</a>
+        </div>
+
+    </div>
+</section>
+
+
+
+
+<!-- ======================== FOOTER ======================== -->
+<footer class="footer">
+    
+    <div class="footer-left">
+        <img src="Logo.png" alt="Logo Parroquia">
+    </div>
+
+    <div class="footer-center">
+        <p class="dev-name">Federik Gutierrez</p>
+        <p class="dev-name">Eric Patterson</p>
+    </div>
+
+    <div class="footer-right">
+        <a href="https://wa.me/50762074011"><img src="Whatsapp.png" alt="Whatsapp"></a>
+        <a href="https://www.instagram.com/pnsdolores?igsh=MXN3NHpucjIxYnFyYQ=="><img src="Instagram.png" alt="Instagram"></a>
+        <a href="https://www.facebook.com/pnsdolores"><img src="Facebook.png" alt="Facebook"></a>
+    </div>
+
+</footer>
+
+
+<!-- ======================== SCRIPT HEADER SCROLL ======================== -->
+<script>
+    window.addEventListener("scroll", function() {
+        const header = document.querySelector(".head");
+        if (window.scrollY > 50) {
+            header.classList.add("scrolled");
+        } else {
+            header.classList.remove("scrolled");
+        }
+    });
+</script>
+
+</body>
+</html>
